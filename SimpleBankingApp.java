@@ -4,7 +4,7 @@ import java.util.Scanner;
 public class SimpleBankingApp {
 	public static void main(String[]arg) {
 		Scanner sc=new Scanner(System.in);
-		System.out.println("For transaction enter yor pin");
+		System.out.println("For transaction enter yor Pin=");
 		String pin=sc.next();
 		if(pin.equals("onkar1234")) {
 			System.out.println("Welcome to SBI Bank😊");
@@ -31,7 +31,7 @@ public class SimpleBankingApp {
 				double withdraw=sc.nextDouble();
 				if(withdraw<=balance) {
 					balance-=withdraw;
-					System.out.println("You successfuly withdraw 👍/nBalance="+balance);
+					System.out.println("You successfuly withdraw Thank you👍/nBalance="+balance);
 				}else {
 					System.out.println("Insufficiant balance🤦‍♂️...");
 				}
